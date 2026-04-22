@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VideoCheck</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- Sidebar -->
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect x="2" y="2" width="24" height="24" rx="3" stroke="var(--accent)" stroke-width="1.5"/>
+            <path d="M10 9L20 14L10 19V9Z" fill="var(--accent)"/>
+            <rect x="2" y="2" width="6" height="6" fill="var(--accent)" opacity="0.3"/>
+            <rect x="20" y="20" width="6" height="6" fill="var(--accent)" opacity="0.3"/>
+          </svg>
+          <span class="logo-text">VIDEO<span class="logo-accent">CHECK</span></span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">HERRAMIENTAS</div>
+
+        <a href="#video-tools" class="nav-item active" data-page="video-tools">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none">
+            <rect x="1" y="4" width="14" height="12" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M15 8L19 6V14L15 12" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M5 9L5 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M8 8L8 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span>Video Tools</span>
+        </a>
+
+        <a href="#image-to-video" class="nav-item" data-page="image-to-video">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none">
+            <rect x="2" y="3" width="10" height="8" rx="1" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="5.5" cy="6.5" r="1" fill="currentColor" opacity="0.6"/>
+            <path d="M2 9L5 7L8 9.5L10 8L12 9.5" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M14 10L18 12L14 14V10Z" fill="currentColor" opacity="0.7"/>
+            <path d="M14 16H18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M14 18H16" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span>Imagen → Video</span>
+        </a>
+
+        <a href="#stabilize" class="nav-item" data-page="stabilize">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none">
+            <path d="M10 2V5M10 15V18M2 10H5M15 10H18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="10" cy="10" r="1.5" fill="currentColor"/>
+            <path d="M4 4L6.5 6.5M13.5 13.5L16 16M16 4L13.5 6.5M6.5 13.5L4 16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+          </svg>
+          <span>Estabilización</span>
+        </a>
+
+        <a href="#quality" class="nav-item" data-page="quality">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none">
+            <path d="M3 14L7 9L10 12L13 7L17 10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="1" y="1" width="18" height="18" rx="2" stroke="currentColor" stroke-width="1.2" opacity="0.4"/>
+            <circle cx="7" cy="9" r="1" fill="currentColor"/>
+            <circle cx="10" cy="12" r="1" fill="currentColor"/>
+            <circle cx="13" cy="7" r="1" fill="currentColor"/>
+          </svg>
+          <span>Análisis de Calidad</span>
+        </a>
+
+        <a href="#watermark" class="nav-item" data-page="watermark">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none">
+            <path d="M3 15L10 4L17 15H3Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M7 12L10 7L13 12" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" opacity="0.5"/>
+            <circle cx="10" cy="12.5" r="0.8" fill="currentColor" opacity="0.6"/>
+          </svg>
+          <span>Marca de Agua</span>
+        </a>
+
+        <div class="nav-divider"></div>
+        <div class="nav-section-label">CREACIÓN</div>
+
+        <a href="#meme" class="nav-item" data-page="meme">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none">
+            <rect x="2" y="2" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.4"/>
+            <circle cx="7" cy="8" r="1.2" fill="currentColor"/>
+            <circle cx="13" cy="8" r="1.2" fill="currentColor"/>
+            <path d="M6 12.5C6 12.5 7.5 14.5 10 14.5C12.5 14.5 14 12.5 14 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M3 5H17" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+            <path d="M3 15H17" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+          </svg>
+          <span>Generador de Memes</span>
+        </a>
+
+        <a href="#sticker" class="nav-item" data-page="sticker">
+          <svg class="nav-icon" viewBox="0 0 20 20" fill="none">
+            <path d="M10 2C5.58 2 2 5.58 2 10C2 14.42 5.58 18 10 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M18 10C18 8.5 17.5 7.1 16.6 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M14 18L18 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M14 14H18V18" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <circle cx="10" cy="10" r="3" stroke="currentColor" stroke-width="1.2" opacity="0.5"/>
+          </svg>
+          <span>Generador de Stickers</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span class="version-badge">v1.0.0</span>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main id="main-content">
+      <div id="page-content">
+        <!-- Pages render here -->
+      </div>
+    </main>
+
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
